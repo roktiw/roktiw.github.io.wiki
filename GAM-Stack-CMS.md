@@ -1,0 +1,1 @@
+Use GitHub Actions and Markdown as Content Management System
